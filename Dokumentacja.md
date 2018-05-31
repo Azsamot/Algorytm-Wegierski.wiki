@@ -1,0 +1,23 @@
+# Algorytm Węgierski
+## Zadanie
+### Treść
+24. Optymalne przypisanie *n* pracowników do *n* maszyn (algorytm węgierski).
+### Opis problemu
+Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego pracownika dla pracy przy danej maszynie jest znana. Poszczególne wartości można w łatwy sposób przedstawić za pomocą macierzy. Naszym zadaniem jest przypisanie pracowników do maszyn tak, aby w sumie ich praca była wykonywana w najbardziej efektywny sposób.
+## Instrukcja obsługi
+ Po uruchomieniu programu wyświetla się powitanie oraz proste menu.
+* Użytkownik ma do wyboru jedną z trzech opcji:
+1. ***Wpisz macierz*** - pozwala na własnoręczne wpisanie wartości w macierz
+2. ***Wygeneruj macierz losowo*** - generuje macierz z losowymi wartościami w zakresie <1, 9999>
+3. ***Wyjdź*** - zamyka program
+* Należy wpisać numer wybranej opcji i nacisnąć klawisz *enter*.
+* Po wybraniu opcji **1** lub **2** należy ponownie wybrać jedną z trzech opcji:
+1. ***Wyświetl tylko wynik*** - wyświetla wyłącznie macierz oraz wynik będący sumą wybranych efektywności
+2. ***Wyświetl krok po kroku*** - wyświetla macierz wejściową oraz jej przekształcenia wykonywane w kolejnych krokach
+3. ***Wyjdź*** - zamyka program
+* Wyświetlanie wyniku w poszczególnych przypadkach:
+  * W przypadku wyświetlania krok po kroku, na początku zostaje wyświetlona macierz wejściowa oraz pierwszy krok przekształceń. *<opis>* Aby przejść do kolejnego kroku należy wcisnąć dowolny przycisk.
+  * W obu przypadkach, na koniec zostaje wyświetlona macierz wejściowa wraz z zaznaczonymi na zielono wybranymi przez algorytm wartościami w poszczególnych wierszach? kolumnach? oraz suma tych wartości.
+* Program kończy działanie i ponownie wyświetla początkowe menu.
+
+## Przykłady
