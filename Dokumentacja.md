@@ -22,9 +22,12 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
 * W obu przypadkach, na koniec zostaje wyświetlona macierz wejściowa wraz z zaznaczonymi na zielono wybranymi przez algorytm wartościami w poszczególnych <!---wierszach? kolumnach?--> oraz suma tych wartości.
 * Program kończy działanie i ponownie wyświetla początkowe menu.
 
+## Opis algorytmu
+
 ## Przykłady
 |          |  Maszyna1     | Maszyna2      | Maszyna3  |
 | -------- |:-------------:|:-------------:|:---------:|
 |Pracownik1| x             | x             | x         |
 |Pracownik2| x             | x             | x         |
 |Pracownik3| x             | x             | x         |
+## Złożoność obliczeniowa
