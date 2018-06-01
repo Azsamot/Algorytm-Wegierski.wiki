@@ -15,14 +15,16 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
 1. ***Wyświetl tylko wynik*** - wyświetla wyłącznie macierz oraz wynik będący sumą wybranych efektywności
 2. ***Wyświetl krok po kroku*** - wyświetla macierz wejściową oraz jej przekształcenia wykonywane w kolejnych krokach
 3. ***Wyjdź*** - zamyka program
-* Wyświetlanie wyniku w poszczególnych przypadkach:
-  * W przypadku wyświetlania krok po kroku, na początku zostaje wyświetlona macierz wejściowa oraz pierwszy krok przekształceń. *<opis>* Aby przejść do kolejnego kroku należy wcisnąć dowolny przycisk.
-  * W obu przypadkach, na koniec zostaje wyświetlona macierz wejściowa wraz z zaznaczonymi na zielono wybranymi przez algorytm wartościami w poszczególnych wierszach? kolumnach? oraz suma tych wartości.
+* Wyświetlanie wyniku w przypadku wybrania opcji nr 2:
+  * Na początku zostaje wyświetlona macierz wejściowa oraz pierwszy krok przekształceń.
+  * <!---opis---> 
+  * Aby przejść do kolejnego kroku należy wcisnąć dowolny przycisk.
+* W obu przypadkach, na koniec zostaje wyświetlona macierz wejściowa wraz z zaznaczonymi na zielono wybranymi przez algorytm wartościami w poszczególnych <!---wierszach? kolumnach?--> oraz suma tych wartości.
 * Program kończy działanie i ponownie wyświetla początkowe menu.
 
 ## Przykłady
 |          |  Maszyna1     | Maszyna2      | Maszyna3  |
 | -------- |:-------------:|:-------------:|:---------:|
 |Pracownik1| x             | x             | x         |
-|Pracownik2| x             | x             |   x       |
-|Pracownik3| x             | x             |    x      |
+|Pracownik2| x             | x             | x         |
+|Pracownik3| x             | x             | x         |
