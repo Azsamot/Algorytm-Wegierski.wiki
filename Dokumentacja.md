@@ -21,3 +21,8 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
 * Program kończy działanie i ponownie wyświetla początkowe menu.
 
 ## Przykłady
+|          |  Maszyna1     | Maszyna2      | Maszyna3  |
+| -------- |:-------------:|:-------------:|:---------:|
+|Pracownik1| x             | x             | x         |
+|Pracownik2| x             | x             |   x       |
+|Pracownik3| x             | x             |    x      |
