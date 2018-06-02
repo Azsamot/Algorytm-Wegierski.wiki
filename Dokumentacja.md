@@ -7,7 +7,7 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
 ## Instrukcja obsługi
  Po uruchomieniu programu wyświetla się powitanie oraz proste menu.
 * Użytkownik ma do wyboru jedną z trzech opcji:
-1. ***Wpisz macierz*** - pozwala na własnoręczne wpisanie naturalnych wartości w macierz (uwaga, liczby powyżej 9999 mogą powodować nieprawidłowe wyświetlanie macierzy)
+1. ***Wpisz macierz*** - pozwala na własnoręczne wpisanie naturalnych wartości w macierz (**Uwaga!** Liczby powyżej 9999 mogą powodować nieprawidłowe wyświetlanie macierzy)
 2. ***Wygeneruj macierz losowo*** - generuje macierz z losowymi wartościami w zakresie <1, 9999>
 3. ***O programie*** - wyświetla krótką informację o programie oraz jego autorów
 4. ***Wyjdź*** - zamyka program
