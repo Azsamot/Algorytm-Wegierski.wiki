@@ -23,7 +23,13 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
 * Program kończy działanie i ponownie wyświetla początkowe menu.
 
 ## Opis algorytmu
-
+* **Krok 1:** Dla każdego wiersza szukamy jego minimum i odejmujemy od niego to minimum.
+* **Krok 2:** Dla każdej kolumny szukamy jej minimum i odejmujemy od niej to minimum.
+* **Krok 3:** Wszystkie zera zakreślamy jak najmniejszą liczbą linii.
+  * Jeśli liczba linii jest równa rozmiarowi macierzy to przechodzimy do **kroku 4**.
+  * W przeciwnym przypadku: znajdujemy minimum wśród niezakreślonych elementów, odejmujemy je od wszystkich 
+    niezakreślonych elementów i dodajemy do wszystkich elementów leżących na przecięciu 2 linii i powtarzamy **krok 3**.
+* **Krok 4:** Zaczynając od pierwszego wiersza wybieramy jedno zero dla każdego wiersza przy czym wykreślamy inne zera w kolumnie i wierszu, w którym występuje zakreślone zero.
 ## Przykłady
 |          |  Maszyna1     | Maszyna2      | Maszyna3      |
 | -------- |:-------------:|:-------------:|:-------------:|
