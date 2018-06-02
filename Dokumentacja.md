@@ -13,7 +13,11 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
     niezakreślonych elementów i dodajemy do wszystkich elementów leżących na przecięciu 2 linii i powtarzamy **krok 3**.
 * **Krok 4:** Zaczynając od pierwszego wiersza wybieramy jedno zero dla każdego wiersza przy czym wykreślamy inne zera w kolumnie i wierszu, w którym występuje zakreślone zero.
 ## Złożoność obliczeniowa
-
+ **Krok 1:** O(n<sup>2</sup>)  
+ **Krok 2:** O(n<sup>2</sup>)  
+ **Krok 3:** O(n<sup>3</sup>)  
+ **Krok 4:** O(n<sup>3</sup>)  
+ **Końcowe przypisanie:** O(n<sup>2</sup>)  
 ## Instrukcja obsługi
  Po uruchomieniu programu wyświetla się powitanie oraz proste menu.
 * Użytkownik ma do wyboru jedną z trzech opcji:
