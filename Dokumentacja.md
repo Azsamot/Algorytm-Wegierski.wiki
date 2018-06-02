@@ -9,7 +9,8 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
 * Użytkownik ma do wyboru jedną z trzech opcji:
 1. ***Wpisz macierz*** - pozwala na własnoręczne wpisanie wartości w macierz
 2. ***Wygeneruj macierz losowo*** - generuje macierz z losowymi wartościami w zakresie <1, 9999>
-3. ***Wyjdź*** - zamyka program
+3. ***O programie*** - wyświetla krótką informację o programie oraz jego autorów
+4. ***Wyjdź*** - zamyka program
 * Należy wpisać numer wybranej opcji i nacisnąć klawisz *enter*.
 * Po wybraniu opcji **1** lub **2** należy ponownie wybrać jedną z trzech opcji:
 1. ***Wyświetl tylko wynik*** - wyświetla wyłącznie macierz oraz wynik będący sumą wybranych efektywności
