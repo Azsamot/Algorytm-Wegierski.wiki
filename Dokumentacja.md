@@ -12,6 +12,8 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
   * W przeciwnym przypadku: znajdujemy minimum wśród niezakreślonych elementów, odejmujemy je od wszystkich 
     niezakreślonych elementów i dodajemy do wszystkich elementów leżących na przecięciu 2 linii i powtarzamy **krok 3**.
 * **Krok 4:** Zaczynając od pierwszego wiersza wybieramy jedno zero dla każdego wiersza przy czym wykreślamy inne zera w kolumnie i wierszu, w którym występuje zakreślone zero.
+## Złożoność obliczeniowa
+
 ## Instrukcja obsługi
  Po uruchomieniu programu wyświetla się powitanie oraz proste menu.
 * Użytkownik ma do wyboru jedną z trzech opcji:
@@ -52,5 +54,3 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
 |Pracownik3|       1       |       1       |        0      |
 
 Po jednym kroku (odjęcie minimum wiersza w każdym wierszu) widać, że możemy przypisać Pracownika1 do Maszyny1, Pracownika2 do Maszyny2 i Pracownika3 do Maszyny3.
-
-## Złożoność obliczeniowa
