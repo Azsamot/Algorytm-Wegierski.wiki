@@ -3,7 +3,15 @@
 ### Treść
 24. Optymalne przypisanie *n* pracowników do *n* maszyn (algorytm węgierski).
 ### Opis problemu
-Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego pracownika dla pracy przy danej maszynie jest znana. Poszczególne wartości można w łatwy sposób przedstawić za pomocą macierzy. Naszym zadaniem jest przypisanie pracowników do maszyn tak, aby w sumie ich praca była wykonywana w najbardziej efektywny sposób.
+Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego pracownika dla pracy przy danej maszynie jest znana. Poszczególne wartości można w łatwy sposób przedstawić za pomocą macierzy. Naszym zadaniem jest przypisanie pracowników do maszyn tak, aby w sumie ich praca była wykonywana w najbardziej efektywny sposób.  
+## Opis algorytmu
+* **Krok 1:** Dla każdego wiersza szukamy jego minimum i odejmujemy od niego to minimum.
+* **Krok 2:** Dla każdej kolumny szukamy jej minimum i odejmujemy od niej to minimum.
+* **Krok 3:** Wszystkie zera zakreślamy jak najmniejszą liczbą linii.
+  * Jeśli liczba linii jest równa rozmiarowi macierzy to przechodzimy do **kroku 4**.
+  * W przeciwnym przypadku: znajdujemy minimum wśród niezakreślonych elementów, odejmujemy je od wszystkich 
+    niezakreślonych elementów i dodajemy do wszystkich elementów leżących na przecięciu 2 linii i powtarzamy **krok 3**.
+* **Krok 4:** Zaczynając od pierwszego wiersza wybieramy jedno zero dla każdego wiersza przy czym wykreślamy inne zera w kolumnie i wierszu, w którym występuje zakreślone zero.
 ## Instrukcja obsługi
  Po uruchomieniu programu wyświetla się powitanie oraz proste menu.
 * Użytkownik ma do wyboru jedną z trzech opcji:
@@ -30,15 +38,6 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
 * W obu przypadkach, na koniec zostaje wyświetlona macierz wejściowa wraz z zaznaczonymi na zielono wybranymi przez algorytm wartościami w poszczególnych wierszach oraz suma tych wartości.  
    ![](https://github.com/Azsamot/Algorytm-Wegierski/blob/master/wartości.png)  
 * Program kończy działanie i ponownie wyświetla początkowe menu.
-
-## Opis algorytmu
-* **Krok 1:** Dla każdego wiersza szukamy jego minimum i odejmujemy od niego to minimum.
-* **Krok 2:** Dla każdej kolumny szukamy jej minimum i odejmujemy od niej to minimum.
-* **Krok 3:** Wszystkie zera zakreślamy jak najmniejszą liczbą linii.
-  * Jeśli liczba linii jest równa rozmiarowi macierzy to przechodzimy do **kroku 4**.
-  * W przeciwnym przypadku: znajdujemy minimum wśród niezakreślonych elementów, odejmujemy je od wszystkich 
-    niezakreślonych elementów i dodajemy do wszystkich elementów leżących na przecięciu 2 linii i powtarzamy **krok 3**.
-* **Krok 4:** Zaczynając od pierwszego wiersza wybieramy jedno zero dla każdego wiersza przy czym wykreślamy inne zera w kolumnie i wierszu, w którym występuje zakreślone zero.
 ## Przykłady
 |          |  Maszyna1     | Maszyna2      | Maszyna3      |
 | -------- |:-------------:|:-------------:|:-------------:|
