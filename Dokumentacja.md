@@ -19,15 +19,24 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
   * Na początku zostaje wyświetlona macierz wejściowa oraz pierwszy krok przekształceń.
   * <!---opis---> 
   * Aby przejść do kolejnego kroku należy wcisnąć dowolny przycisk.
-* W obu przypadkach, na koniec zostaje wyświetlona macierz wejściowa wraz z zaznaczonymi na zielono wybranymi przez algorytm wartościami w poszczególnych <!---wierszach? kolumnach?--> oraz suma tych wartości.
+* W obu przypadkach, na koniec zostaje wyświetlona macierz wejściowa wraz z zaznaczonymi na zielono wybranymi przez algorytm wartościami w poszczególnych wierszach oraz suma tych wartości.
 * Program kończy działanie i ponownie wyświetla początkowe menu.
 
 ## Opis algorytmu
 
 ## Przykłady
-|          |  Maszyna1     | Maszyna2      | Maszyna3  |
-| -------- |:-------------:|:-------------:|:---------:|
-|Pracownik1| x             | x             | x         |
-|Pracownik2| x             | x             | x         |
-|Pracownik3| x             | x             | x         |
+|          |  Maszyna1     | Maszyna2      | Maszyna3      |
+| -------- |:-------------:|:-------------:|:-------------:|
+|Pracownik1|       2       |       3       |        3      |
+|Pracownik2|       3       |       2       |        3      |
+|Pracownik3|       3       |       3       |        2      |
+
+|          |  Maszyna1     | Maszyna2      | Maszyna3      |
+| -------- |:-------------:|:-------------:|:-------------:|
+|Pracownik1|       0       |       1       |        1      |
+|Pracownik2|       1       |       0       |        1      |
+|Pracownik3|       1       |       1       |        0      |
+
+Po jednym kroku (odjęcie minimum wiersza w każdym wierszu) widać, że możemy przypisać Pracownika1 do Maszyny1, Pracownika2 do Maszyny2 i Pracownika3 do Maszyny3.
+
 ## Złożoność obliczeniowa
