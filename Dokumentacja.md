@@ -21,11 +21,11 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
    ![](https://github.com/Azsamot/Algorytm-Wegierski/blob/master/wejściowa.png)  
   * W każdym kroku wyświetlają się następujące macierze (z wyjątkiem kroku 1 i 2, tam wyświetlają się tylko 2 pierwsze z poniższych macierzy):  
    ![](https://github.com/Azsamot/Algorytm-Wegierski/blob/master/zeraniezalezne.png)  
-   Macierz z zaznaczonymi zerami (w kroku 3 po odjęciu minimum w wierszach i kolumnach, w każdym kolejnym po kroku 4 (**Uwaga!** chodzi o krok 4 algorytmu, nie krok 4 obliczeń))  
+    * Macierz z zaznaczonymi zerami (w kroku 3 po odjęciu minimum w wierszach i kolumnach, w każdym kolejnym po kroku 4 (**Uwaga!** chodzi o krok 4 algorytmu, nie krok 4 obliczeń))  
    ![](https://github.com/Azsamot/Algorytm-Wegierski/blob/master/zeraniezaleznepom.png)  
-   Macierz pomocnicza z zaznaczonymi zerami niezależnymi - 1 oznacza zero niezależne, 2 oznacza zero, które zostało skreślone przez wybór zera niezależnego w tym samym wierszu/kolumnie, 0 oznacza inną wartość niebędącą zerem.  
+    * Macierz pomocnicza z zaznaczonymi zerami niezależnymi - 1 oznacza zero niezależne, 2 oznacza zero, które zostało skreślone przez wybór zera niezależnego w tym samym wierszu/kolumnie, 0 oznacza inną wartość niebędącą zerem.  
    ![](https://github.com/Azsamot/Algorytm-Wegierski/blob/master/linie.png)  
-   Macierz jak najmniejszej liczby linii potrzebnych do zakrycia zer - 1 oznacza wartość zakreśloną przez linię, 2 oznacza wartość na przecięciu obu linii, 0 oznacza wartość niezakreśloną przez żadną linię. 
+    * Macierz jak najmniejszej liczby linii potrzebnych do zakrycia zer - 1 oznacza wartość zakreśloną przez linię, 2 oznacza wartość na przecięciu obu linii, 0 oznacza wartość niezakreśloną przez żadną linię. 
   * Aby przejść do kolejnego kroku należy wcisnąć dowolny przycisk.
 * W obu przypadkach, na koniec zostaje wyświetlona macierz wejściowa wraz z zaznaczonymi na zielono wybranymi przez algorytm wartościami w poszczególnych wierszach oraz suma tych wartości.  
    ![](https://github.com/Azsamot/Algorytm-Wegierski/blob/master/wartości.png)  
