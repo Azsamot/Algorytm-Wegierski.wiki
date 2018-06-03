@@ -5,7 +5,7 @@
 ### Opis problemu
 Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego pracownika dla pracy przy danej maszynie jest znana. Poszczególne wartości można w łatwy sposób przedstawić za pomocą macierzy. Naszym zadaniem jest przypisanie pracowników do maszyn tak, aby w sumie ich praca była wykonywana w najbardziej efektywny sposób.  
 ## Opis algorytmu
-* **Krok 1:** Dla każdego wiersza szukamy jego minimum i odejmujemy od niego to minimum.
+* **Krok 1:** Dla każdego wiersza szukamy jego minimum i odejmujemy je od każdego elementu w tym wierszu.
 * **Krok 2:** Dla każdej kolumny szukamy jej minimum i odejmujemy od niej to minimum.
 * **Krok 3:** Wszystkie zera zakreślamy jak najmniejszą liczbą linii.
   * Jeśli liczba linii jest równa rozmiarowi macierzy to przechodzimy do **kroku 4**.
