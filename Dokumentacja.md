@@ -22,7 +22,8 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
 ## Instrukcja obsługi
  Po uruchomieniu programu wyświetla się powitanie oraz proste menu.
 * Użytkownik ma do wyboru jedną z trzech opcji:
-1. ***Wpisz macierz*** - pozwala na własnoręczne wpisanie naturalnych wartości w macierz (**Uwaga!** Liczby powyżej 9999 mogą powodować nieprawidłowe wyświetlanie macierzy)
+1. ***Wpisz macierz*** - pozwala na własnoręczne wpisanie naturalnych wartości w macierz  
+(**Uwaga!** Liczby powyżej 9999 mogą powodować nieprawidłowe wyświetlanie macierzy)
 2. ***Wygeneruj macierz losowo*** - generuje macierz z losowymi wartościami w zakresie <1, 9999>
 3. ***O programie*** - wyświetla krótką informację o programie oraz jego autorów
 4. ***Wyjdź*** - zamyka program
@@ -31,7 +32,12 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
 1. ***Wyświetl tylko wynik*** - wyświetla wyłącznie macierz oraz wynik będący sumą wybranych efektywności
 2. ***Wyświetl krok po kroku*** - wyświetla macierz wejściową oraz jej przekształcenia wykonywane w kolejnych krokach
 3. ***Wyjdź*** - zamyka program
-* Wyświetlanie wyniku w przypadku wybrania opcji nr 2:
+* Ponownie należy wpisać numer wybranej opcji i nacisnąć klawisz *enter*.
+* Program poprosi o podanie rozmiaru macierzy, czyli liczbę *n* - należy ją wpisać i nacisnąć klawisz *enter*.
+* Jeśli wybrana została opcja **wpisz macierz**, to należy po kolei podać wartości poszczególnych elementów macierzy i zatwierdzić ją klawiszem *enter*.  
+Program wyświetla informację o aktualnie uzupełnianym elemencie w formacie **[**_w_**,** _k_**]**, gdzie *w* oznacza 
+numer wiersza, a *k* numer kolumny oraz *w*, *k* &#8712; <0, *n* - 1>.
+* Wyświetlanie wyniku w przypadku wybrania opcji nr **2**:
   * Na początku zostaje wyświetlona macierz wejściowa.  
    ![](https://github.com/Azsamot/Algorytm-Wegierski/blob/master/wejściowa.png)  
   * W każdym kroku wyświetlają się następujące macierze (z wyjątkiem kroku 1 i 2, tam wyświetlają się tylko 2 pierwsze z poniższych macierzy):  
