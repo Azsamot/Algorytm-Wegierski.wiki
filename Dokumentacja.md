@@ -64,4 +64,4 @@ numer wiersza, a *k* numer kolumny oraz *w*, *k* &#8712; <0, *n* - 1>.
 |Pracownik2|       1       |       0       |        1      |
 |Pracownik3|       1       |       1       |        0      |
 
-Po jednym kroku (odjęcie minimum wiersza w każdym wierszu) widać, że możemy przypisać Pracownika1 do Maszyny1, Pracownika2 do Maszyny2 i Pracownika3 do Maszyny3.
+Już po jednym kroku (odjęcie minimum wiersza w każdym wierszu) widać, że możemy przypisać Pracownika1 do Maszyny1, Pracownika2 do Maszyny2 i Pracownika3 do Maszyny3.
