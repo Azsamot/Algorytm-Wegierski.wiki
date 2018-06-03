@@ -18,6 +18,7 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
  **Krok 3:** O(n<sup>3</sup>)  
  **Krok 4:** O(n<sup>3</sup>)  
  **Końcowe przypisanie:** O(n<sup>2</sup>)  
+ <br>**Całość:** O(n<sup>3</sup>)
 ## Instrukcja obsługi
  Po uruchomieniu programu wyświetla się powitanie oraz proste menu.
 * Użytkownik ma do wyboru jedną z trzech opcji:
