@@ -51,7 +51,7 @@ numer wiersza, a *k* numer kolumny oraz *w*, *k* &#8712; <0, *n* - 1>.
 * W obu przypadkach, na koniec zostaje wyświetlona macierz wejściowa wraz z zaznaczonymi na zielono wybranymi przez algorytm wartościami w poszczególnych wierszach oraz suma tych wartości.  
    ![](https://github.com/Azsamot/Algorytm-Wegierski/blob/master/wartości.png)  
 * Program kończy działanie i ponownie wyświetla początkowe menu.
-## Przykłady
+## Przykład
 |          |  Maszyna1     | Maszyna2      | Maszyna3      |
 | -------- |:-------------:|:-------------:|:-------------:|
 |Pracownik1|       2       |       3       |        3      |
