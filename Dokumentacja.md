@@ -7,6 +7,7 @@ Mamy do dyspozycji *n* pracowników i tyle samo maszyn. Efektywność każdego p
 ## Opis algorytmu
 * **Krok 1:** Dla każdego wiersza szukamy jego minimum i odejmujemy je od każdego elementu w tym wierszu.
 * **Krok 2:** Dla każdej kolumny szukamy jej minimum i odejmujemy je od każdego elementu w tej kolumnie.
+
 * **Krok 3:** Wszystkie zera zakreślamy jak najmniejszą liczbą linii.
   * Jeśli liczba linii jest równa rozmiarowi macierzy to przechodzimy do **kroku 4**.
   * W przeciwnym przypadku: znajdujemy minimum wśród niezakreślonych elementów, odejmujemy je od wszystkich 
